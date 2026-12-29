@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .a {
+            font-size: 40px;
+            text-align: center;
+            font-weight: bold;
+            color: #090;
+            padding-bottom: 5px;
+            font-family: Times New Roman;
+        }
+        .b {
+            font-size: 17px;
+            font-weight: bold;
+            text-align: center;
+            font-family: Times New Roman;
+        }
+        h2 {
+            width: 550px;
+            animation-name: text;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            background-color: rgb(255, 210, 85);
+        }
+        #one {
+            animation-timing-function: ease;
+        }
+        #two {
+            animation-name: color;
+            animation-duration: 10s;
+        }
+        #three {
+            animation-name: color;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        #four {
+            animation-direction: reverse;
+        }
+        #five {
+            animation-direction: alternate-reverse;
+        }
+        @keyframes text {
+            from {
+                margin-left: 100%;
+            }
+            to {
+                margin-left: 0%;
+            }
+        }
+        @keyframes color {
+            from {
+                background-color: red;
+            }
+            to {
+                background-color: green;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="a">Welcome to NIMI</div>
+    <div class="b">a NIMI portal for Online Books</div>
+    <h2 id="one">This text for ease animation-timing-function</h2>
+    <h2 id="two">This text for animation-delay</h2>
+    <h2 id="three">This text for animation delay infinite</h2>
+    <h2 id="four">This text for animation reverse</h2>
+    <h2 id="five">This text for animation alternate-reverse</h2>
+</body>
+</html>
